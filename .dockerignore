@@ -1,0 +1,25 @@
+# Dépendances
+**/node_modules/
+**/npm-debug.log*
+
+# Env
+**/.env
+**/.env.local
+
+# Build
+**/dist/
+**/build/
+
+# Git
+.git/
+.gitignore
+.github/
+
+# Docker
+**/Dockerfile
+**/.dockerignore
+docker-compose*.yml
+
+# OS
+**/.DS_Store
+**/Thumbs.db

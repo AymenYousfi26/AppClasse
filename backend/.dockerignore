@@ -1,0 +1,34 @@
+# Dépendances Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variables d'environnement
+.env
+.env.local
+.env.*.local
+
+# Tests
+tests/
+coverage/
+*.test.js
+
+# Logs
+logs/
+*.log
+
+# Uploads (gérés par volume Docker)
+uploads/
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
